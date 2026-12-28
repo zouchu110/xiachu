@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "name":"下厨手记",
+  "short_name":"下厨手记",
+  "description":"在本机整理菜谱、分步跟做、估算每餐营养。",
+  "lang":"zh-CN",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#fbf9f3",
+  "theme_color":"#fbf9f3",
+  "icons":[
+    {"src":"./icon-192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}
