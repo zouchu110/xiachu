@@ -1,7 +1,7 @@
 // Only application assets, never recipe data, user files or arbitrary responses.
 const scope = self.registration.scope
 const prefix = 'recipe-shell:' + scope + ':'
-const version = prefix + '8452abbb5df29988'
+const version = prefix + '0792736e342cbab9'
 const urls = ['index.html','app.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(p=>new URL(p,scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache = await caches.open(version)
